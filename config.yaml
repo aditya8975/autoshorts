@@ -1,0 +1,92 @@
+# ============================================================
+# autoshorts configuration. Everything you will want to tune is here.
+# ============================================================
+
+# SAFETY SWITCHES -------------------------------------------------
+paused: false            # true = every run exits immediately (also: create a file named KILL, or set AUTOSHORTS_PAUSED=1)
+
+channel:
+  name: "AdityaBKStudio"          # small tag shown at the top of every frame - change me
+  niche: "science, nature, space, history of technology: evergreen curiosity explainers"
+  language: en
+  region: IN                        # geo for Google Trends signals (IN, US, GB ...)
+  use_evergreen_fallback: true      # if trend ideas fail, use the built-in list of classic articles (evergreen_titles adds yours)
+  allow_biographies: false          # biography articles make list-like scripts; keep false for a curiosity channel
+  blocked_keywords: []              # extra words that must never appear in a topic
+
+publish:
+  # dry     = build the video only (safe default)
+  # private = upload to YouTube as PRIVATE (use this for the first week and check the result in YouTube Studio)
+  # public  = upload public to YouTube and (if enabled) post the Reel on Instagram
+  mode: dry
+  youtube: true
+  instagram: false                  # turn on after the Instagram setup in README.md
+
+limits:
+  min_hours_between_runs: 18        # protects against double runs / manual re-triggers
+  max_per_24h: 2
+  max_consecutive_failures: 3       # real malfunctions in a row, then the pipeline pauses itself and alerts you
+  max_consecutive_skips: 4          # days with no acceptable script in a row before the alert says "change something"
+
+script:
+  min_words: 75                     # 75 words is about 26 s of speech; the video-length gate (25 s) is the real limit
+  max_words: 140
+  min_scenes: 6
+  max_scenes: 6
+  context_chars: 7000
+  max_topics: 3                     # try up to 3 different topics per run
+  max_topic_scans: 12               # cap on articles checked per run (each costs 1 LLM call)
+  extra_mechanical_retries: 3       # extra rewrites allowed for length/grounding failures (not counted as editorial attempts)
+  attempts_per_topic: 2             # rewrites per topic (rewrites receive the judge's concrete instructions)
+  topic_abandon_score: 4            # first draft this low = the TOPIC is weak, move on immediately
+  min_verified_facts: 3
+  min_support_ratio: 0.25           # soft signal only; the LLM audit decides
+  llm_audit: true                   # extra LLM pass that lists unsupported claims
+
+voice:
+  voices: [af_heart, af_bella, af_nicole, am_michael, am_fenrir, bf_emma]   # Kokoro voices, one picked per video
+  speed: 1.05
+  scene_pad_seconds: 0.20
+  tail_seconds: 0.7
+
+video:
+  min_seconds: 25
+  max_seconds: 58
+  caption_font: "DejaVu Sans"
+  caption_size: 80
+  caption_margin_v: 520
+  caption_uppercase: true
+  # text_font_path: /path/to/Font-Bold.ttf   # optional
+
+render:
+  stock_footage: false              # true + PEXELS_API_KEY secret = use Pexels portrait clips as backgrounds
+  music_dir: assets/music           # drop royalty-free .mp3 files here (you must own the rights); empty = no music
+
+quality:
+  max_similarity: 0.55              # reject a script too similar to a recent one
+  min_judge_score: 7                # a script at/above this is published straight away
+  fallback_min_score: 6             # after all topics are tried, accept the best script scoring at least this; else skip the day
+
+llm:
+  # tried in order; the first one that answers wins. Model names change often - edit them here.
+  providers: [gemini, groq, openrouter]
+  models:
+    gemini: gemini-3.5-flash-lite
+    groq: openai/gpt-oss-120b
+    openrouter: openrouter/free
+    ollama: llama3.1:8b
+
+youtube:
+  category_id: "28"                 # 28 = Science & Technology
+  contains_synthetic_media: true    # sets status.containsSyntheticMedia (AI disclosure)
+  disclosure_line: "Narration and visuals are AI-generated."
+
+instagram:
+  api_version: v25.0
+  host: graph.instagram.com
+  mark_ai_generated: true           # sets is_ai_generated on the Reel
+  poll_seconds: 600
+
+hosting:                            # Instagram needs a public URL for the MP4
+  provider: github_release          # github_release (repo must be PUBLIC) | s3 (Cloudflare R2 etc.)
+  keep_releases: 10

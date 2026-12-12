@@ -1,0 +1,31 @@
+name: selftest
+# Run this ONCE by hand (Actions tab > selftest > Run workflow) to prove the renderer works on GitHub's free runners.
+# It uses a bundled fixture: no API keys, no network LLM, never publishes.
+on:
+  workflow_dispatch:
+
+jobs:
+  selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: sudo apt-get update -y && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-models-v1
+      - run: pip install -r requirements.txt pytest
+      - run: python -m pytest -q
+      - run: python -m autoshorts selftest
+      - uses: actions/upload-artifact@v4
+        with:
+          name: selftest-video
+          path: |
+            out/**/final.mp4
+            out/**/contact.jpg
+            out/**/quality.json

@@ -1,0 +1,33 @@
+name: refresh-instagram-token
+# Instagram long-lived tokens expire after about 60 days. This renews it twice a month and stores the new value in the
+# IG_ACCESS_TOKEN repository secret. Needs a fine-grained personal access token saved as secret GH_PAT
+# (this repository only, permission "Secrets: Read and write").
+on:
+  schedule:
+    - cron: "0 4 1,15 * *"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests pyyaml pynacl
+      - name: Refresh token and update the repository secret
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+        run: python -m autoshorts refresh-token
+      - name: Alert if refresh failed
+        if: failure()
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python -c "from autoshorts import notify; notify.send('Instagram token refresh FAILED - regenerate the token manually before it expires.')"

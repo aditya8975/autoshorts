@@ -1,0 +1,21 @@
+{
+  "title": "The Animal With Three Hearts and Blue Blood",
+  "hook": "This animal has three hearts, blue blood, and a brain in every arm.",
+  "scenes": [
+    {"narration": "This animal has three hearts, blue blood, and a mini brain in every arm. Meet the octopus.", "on_screen": "3 HEARTS. BLUE BLOOD.", "visual": "octopus underwater"},
+    {"narration": "Two of its hearts push blood through the gills, while the third sends it around the rest of the body.", "on_screen": "Three hearts, three jobs", "visual": "octopus swimming"},
+    {"narration": "And when the octopus swims, that main heart actually stops beating, which is why it would rather crawl.", "on_screen": "Swimming stops its heart", "visual": "octopus crawling reef"},
+    {"narration": "Its blood is blue because it carries oxygen with a copper-rich protein called hemocyanin, which works well in cold, low-oxygen water.", "on_screen": "Copper makes blood blue", "visual": "deep sea"},
+    {"narration": "Then there is the brain. About 500 million neurons, and roughly two thirds of them sit in the arms.", "on_screen": "Two thirds in the arms", "visual": "octopus arms"},
+    {"narration": "That means each arm can make some decisions on its own. No skeleton, just a beak, so it squeezes through almost any gap. Would you trade your one heart for three?", "on_screen": "Would you trade?", "visual": "octopus squeezing"}
+  ],
+  "description": "Why does an octopus have three hearts and blue blood? A 40-second tour of one of the strangest bodies in the ocean.",
+  "hashtags": ["#octopus", "#sciencefacts", "#animals", "#ocean", "#shorts"],
+  "facts": [
+    {"claim": "An octopus has three hearts", "evidence": "An octopus has three hearts."},
+    {"claim": "The main heart stops when it swims", "evidence": "The systemic heart stops beating when the animal swims, which helps explain why octopuses prefer to crawl and tire quickly when they swim."},
+    {"claim": "Blue blood from hemocyanin", "evidence": "It contains the copper-rich protein hemocyanin, which carries oxygen and works well in cold, low-oxygen water."},
+    {"claim": "About 500 million neurons, two thirds in the arms", "evidence": "It has about 500 million neurons, and roughly two thirds of them are located in the arms rather than in the central brain."},
+    {"claim": "Only the beak is hard", "evidence": "The only hard part of its body is the beak, so it can squeeze through any opening larger than its beak."}
+  ]
+}
