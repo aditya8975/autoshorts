@@ -15,10 +15,26 @@
         "mean_volume": -16.4
       },
       "status": "dry"
+    },
+    {
+      "id": "20261214-1952-koch-snowflake",
+      "ts": "2026-12-14T19:53:45+00:00",
+      "ts_epoch": 1797278025.281178,
+      "topic_title": "Koch snowflake",
+      "judge_score": 7,
+      "title": "The Infinite Perimeter Paradox",
+      "narration": "Can a shape hold infinite length inside a tiny, finite space? Meet the Koch snowflake, a famous fractal built by starting with an equilateral triangle and adding outward bends. As you add more triangles in successive stages, the perimeters increase without bound. This means your boundary stretches out infinitely far into the surrounding space. Yet, amazingly, the areas enclosed by the successive stages converge to just eighty-five times the original triangle. And that is how the snowflake manages to enclose a finite area while having an infinite perimeter.",
+      "voice": "am_michael",
+      "metrics": {
+        "duration": 38.57,
+        "size_mb": 7.0,
+        "mean_volume": -17.2
+      },
+      "status": "dry"
     }
   ],
-  "failures": 1,
+  "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-13T18:12:02+00:00",
-  "last_success": "2026-12-12T08:53:08+00:00"
+  "last_run": "2026-12-14T19:52:48+00:00",
+  "last_success": "2026-12-14T19:53:45+00:00"
 }
