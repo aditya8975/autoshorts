@@ -47,10 +47,26 @@
         "mean_volume": -16.8
       },
       "status": "dry"
+    },
+    {
+      "id": "20261217-1016-siberian-ice-maiden",
+      "ts": "2026-12-17T10:17:52+00:00",
+      "ts_epoch": 1797502672.231301,
+      "topic_title": "Siberian Ice Maiden",
+      "judge_score": 8,
+      "title": "The Frozen Princess of Ukok",
+      "narration": "A two-thousand-four-hundred-year-old mummy survived entirely because ancient grave robbers accidentally flooded her tomb with melting snow. Water poured through a robber's shaft and froze into solid ice, sealing the burial chamber for centuries. This icy prison kept organic materials intact, including delicate animal style tattoos decorating the woman's skin. She wore an elaborate wig constructed from animal fat, clay, soot, and carbonised grain husks. And underneath that heavy headdress, she was dressed in a knee-length yellow shirt made of wild silk. And that is how a botched robbery accidentally created the ultimate frozen time capsule of the ancient Eurasian Steppe.",
+      "voice": "am_michael",
+      "metrics": {
+        "duration": 46.0,
+        "size_mb": 7.93,
+        "mean_volume": -17.0
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-15T23:37:26+00:00",
-  "last_success": "2026-12-15T23:38:42+00:00"
+  "last_run": "2026-12-17T10:16:36+00:00",
+  "last_success": "2026-12-17T10:17:52+00:00"
 }
