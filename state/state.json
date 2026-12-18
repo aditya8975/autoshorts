@@ -63,10 +63,26 @@
         "mean_volume": -17.0
       },
       "status": "dry"
+    },
+    {
+      "id": "20261218-0957-gaia-spacecraft",
+      "ts": "2026-12-18T09:58:35+00:00",
+      "ts_epoch": 1797587915.020286,
+      "topic_title": "Gaia (spacecraft)",
+      "judge_score": 7,
+      "title": "The Gaia Mission Extension Mystery",
+      "narration": "Why did Gaia keep observing the stars until twenty twenty-five instead of ending in twenty nineteen? The spacecraft was originally scheduled for a nominal mission spanning from two thousand fourteen to two thousand nineteen. During this period, the telescope monitored each target object about seventy times over five years. Then an unexpected development occurred that changed the operational timeline of the observatory entirely. Its detectors degraded much more slowly than initially expected by the mission engineering teams. And that is why the data acquisition phase received an extension lasting until January twenty twenty-five.",
+      "voice": "af_heart",
+      "metrics": {
+        "duration": 39.03,
+        "size_mb": 7.2,
+        "mean_volume": -16.5
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-17T10:16:36+00:00",
-  "last_success": "2026-12-17T10:17:52+00:00"
+  "last_run": "2026-12-18T09:57:25+00:00",
+  "last_success": "2026-12-18T09:58:35+00:00"
 }
