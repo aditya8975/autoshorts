@@ -95,10 +95,26 @@
         "mean_volume": -16.5
       },
       "status": "dry"
+    },
+    {
+      "id": "20261220-0939-uluru",
+      "ts": "2026-12-20T09:41:49+00:00",
+      "ts_epoch": 1797759709.622069,
+      "topic_title": "Uluru",
+      "judge_score": 7,
+      "title": "The Sandstone Secret of Uluru",
+      "narration": "Deep in the heart of Australia, a colossal sandstone monolith rises proudly into the bright sky! While it stands three hundred forty eight meters high, most of its massive bulk lies underground! And that is not all! This incredible landmark is famous for appearing to change colour daily. Watch closely as it glows a brilliant red at dawn and sunset, dazzling every curious visitor. What causes this fiery hue? The striking reddish colour in the rock derives from iron oxide! So this underground giant keeps amazing us with its secret minerals and stunning daily show!",
+      "voice": "am_michael",
+      "metrics": {
+        "duration": 37.69,
+        "size_mb": 6.49,
+        "mean_volume": -17.5
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-19T09:31:48+00:00",
-  "last_success": "2026-12-19T09:32:51+00:00"
+  "last_run": "2026-12-20T09:39:40+00:00",
+  "last_success": "2026-12-20T09:41:49+00:00"
 }
