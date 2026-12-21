@@ -111,10 +111,26 @@
         "mean_volume": -17.5
       },
       "status": "dry"
+    },
+    {
+      "id": "20261221-1100-quadrantids",
+      "ts": "2026-12-21T11:01:39+00:00",
+      "ts_epoch": 1797850899.821729,
+      "topic_title": "Quadrantids",
+      "judge_score": 8,
+      "title": "The Ghost Constellation Meteor Shower",
+      "narration": "How can a meteor shower be named after a constellation that was officially deleted from the sky? In 1795, the French astronomer Jérôme Lalande created a former constellation called Quadrans Muralis. Then in 1825, Antonio Brucalassi reported that falling stars appeared to radiate from Quadrans Muralis. By 1930, the International Astronomical Union adopted a modern list that did not include Quadrans Muralis. Yet this celestial event still retains the name Quadrantids, honoring that original and nowobsolete constellation. And that is why this January shower carries the legacy of a ghost star pattern.",
+      "voice": "am_michael",
+      "metrics": {
+        "duration": 47.1,
+        "size_mb": 7.79,
+        "mean_volume": -17.3
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-20T09:39:40+00:00",
-  "last_success": "2026-12-20T09:41:49+00:00"
+  "last_run": "2026-12-21T11:00:17+00:00",
+  "last_success": "2026-12-21T11:01:39+00:00"
 }
