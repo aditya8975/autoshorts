@@ -127,10 +127,26 @@
         "mean_volume": -17.3
       },
       "status": "dry"
+    },
+    {
+      "id": "20261223-1039-antibiotic",
+      "ts": "2026-12-23T10:40:43+00:00",
+      "ts_epoch": 1798022443.958746,
+      "topic_title": "Antibiotic",
+      "judge_score": 7,
+      "title": "Ancient Sudanese Antibiotic Use",
+      "narration": "How did ancient Sudanese societies systematically consume antibiotics as part of their diet as early as three fifty to five fifty common era? Chemical analyses of Nubian skeletons show consistent, high levels of tetracycline, a powerful antibiotic. Researchers believe they were brewing beverages from grain fermented with Streptomyces, a bacterium that naturally produces tetracycline. This intentional routine use of antibiotics marks a foundational moment in medical history. In other ancient civilizations, including Egypt, China, Serbia, Greece, and Rome, later evidence shows topical application of moldy bread to treat infections. And that is how early humans interacted with antimicrobial substances long before modern laboratory discoveries were made.",
+      "voice": "af_heart",
+      "metrics": {
+        "duration": 50.43,
+        "size_mb": 8.66,
+        "mean_volume": -16.6
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-21T11:00:17+00:00",
-  "last_success": "2026-12-21T11:01:39+00:00"
+  "last_run": "2026-12-23T10:39:02+00:00",
+  "last_success": "2026-12-23T10:40:43+00:00"
 }
