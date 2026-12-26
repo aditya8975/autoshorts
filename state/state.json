@@ -159,10 +159,26 @@
         "mean_volume": -16.9
       },
       "status": "dry"
+    },
+    {
+      "id": "20261226-1028-peregrine-falcon",
+      "ts": "2026-12-26T10:35:52+00:00",
+      "ts_epoch": 1798281352.275452,
+      "topic_title": "Peregrine falcon",
+      "judge_score": 7,
+      "title": "The Global Urban Hunter",
+      "narration": "The peregrine falcon claims the title of the world's most widespread raptor, living on every major ice-free landmass except New Zealand. This remarkable bird naturally nests on steep cliff edges. But it has also become a highly successful example of urban wildlife by taking advantage of tall buildings as nest sites. Cities provide an abundance of feral pigeons that support many peregrine populations as a staple food source. Whether hunting above wild canyons or bright concrete jungles, these birds face intense sunlight. To combat this, a special patch of black feathers below the eyes reduces glare to improve their vision.",
+      "voice": "af_heart",
+      "metrics": {
+        "duration": 39.23,
+        "size_mb": 7.17,
+        "mean_volume": -16.6
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-25T10:56:45+00:00",
-  "last_success": "2026-12-25T10:58:03+00:00"
+  "last_run": "2026-12-26T10:28:03+00:00",
+  "last_success": "2026-12-26T10:35:52+00:00"
 }
