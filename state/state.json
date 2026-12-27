@@ -175,10 +175,26 @@
         "mean_volume": -16.6
       },
       "status": "dry"
+    },
+    {
+      "id": "20261227-1037-pirate-radio-in-the-united-kin",
+      "ts": "2026-12-27T10:38:39+00:00",
+      "ts_epoch": 1798367919.747223,
+      "topic_title": "Pirate radio in the United Kingdom",
+      "judge_score": 7,
+      "title": "Biscuit Tin Broadcasts: The Wild History of UK Pirate Radio",
+      "narration": "Pirate radio first exploded when adventurous pop lovers started broadcasting from ships in international waters. Radio Caroline famously launched from a ship off the Essex coast in nineteen sixty-four. As laws tightened, creative engineers built homemade transmitters inside cheap, expendable biscuit tins. Daring operators even powered their cassette recorders using ordinary car batteries in the wild seventies. Then stations moved upward, broadcasting massive hits from tall flats and fifteen-storey tower blocks. And that is how rogue rebels outsmarted the government to launch legendary music careers!",
+      "voice": "am_fenrir",
+      "metrics": {
+        "duration": 37.78,
+        "size_mb": 7.15,
+        "mean_volume": -17.0
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-26T10:28:03+00:00",
-  "last_success": "2026-12-26T10:35:52+00:00"
+  "last_run": "2026-12-27T10:37:33+00:00",
+  "last_success": "2026-12-27T10:38:39+00:00"
 }
