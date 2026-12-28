@@ -191,10 +191,26 @@
         "mean_volume": -17.0
       },
       "status": "dry"
+    },
+    {
+      "id": "20261228-1205-game-boy-camera",
+      "ts": "2026-12-28T12:06:34+00:00",
+      "ts_epoch": 1798459594.759655,
+      "topic_title": "Game Boy Camera",
+      "judge_score": 7,
+      "title": "The Retro Camera That Fooled Everyone",
+      "narration": "Who would expect a 1998 Nintendo handheld accessory to feature a swivel selfie camera and hide creepy developer faces deep inside its code? Released to bring light-hearted entertainment to children, this tiny cartridge can store up to thirty dithered grayscale digital images. It features a 180-swivel front-facing camera that allowed users to capture selfies. The software has a few Easter eggs, some of which have been described as creepy, like, for example, scribbled pictures of the developers in it. Players can even enjoy minigames featuring bizarre boss fights and use a chiptune music sequencer. Ultimately, photographers have embraced its technological limitations as artistic challenges, turning a children's toy into a cult favorite.",
+      "voice": "af_bella",
+      "metrics": {
+        "duration": 48.17,
+        "size_mb": 8.66,
+        "mean_volume": -16.6
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-27T10:37:33+00:00",
-  "last_success": "2026-12-27T10:38:39+00:00"
+  "last_run": "2026-12-28T12:05:06+00:00",
+  "last_success": "2026-12-28T12:06:34+00:00"
 }
