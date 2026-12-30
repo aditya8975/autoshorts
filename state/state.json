@@ -223,10 +223,26 @@
         "mean_volume": -17.0
       },
       "status": "dry"
+    },
+    {
+      "id": "20261230-1103-lake-hillier",
+      "ts": "2026-12-30T11:05:08+00:00",
+      "ts_epoch": 1798628708.395529,
+      "topic_title": "Lake Hillier",
+      "judge_score": 7,
+      "title": "The Bubble Gum Waters of Western Australia",
+      "narration": "Why does a six-hundred-metre saltwater lake glow a permanent bubble gum pink? This vibrant shade comes from tiny red algae and bacteria living in the water. And that is why the colour remains even when you take the water away. The high salt content is actually comparable to the famous waters of the Dead Sea. But despite this extreme saltiness, the lake exhibits no known adverse effects upon humans. So visitors can safely swim in the pink marvel, though viewing it usually requires a flight.",
+      "voice": "af_bella",
+      "metrics": {
+        "duration": 30.07,
+        "size_mb": 5.77,
+        "mean_volume": -16.6
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-29T11:28:17+00:00",
-  "last_success": "2026-12-29T11:30:16+00:00"
+  "last_run": "2026-12-30T11:03:55+00:00",
+  "last_success": "2026-12-30T11:05:08+00:00"
 }
