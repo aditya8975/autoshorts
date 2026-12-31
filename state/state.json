@@ -239,10 +239,26 @@
         "mean_volume": -16.6
       },
       "status": "dry"
+    },
+    {
+      "id": "20261231-1125-vlc-media-player",
+      "ts": "2026-12-31T11:27:17+00:00",
+      "ts_epoch": 1798716437.632228,
+      "topic_title": "VLC media player",
+      "judge_score": 7,
+      "title": "The Story Behind the Cone",
+      "narration": "Why is the universally recognized icon of a digital media player a bright orange traffic cone? Most software logos feature sleek digital shapes, but this iconic symbol has a surprisingly physical origin. It all traces back to a French academic project that originally began in 1996. During those student days, developers formed a very specific student group. The famous cone icon used in VLC is actually a direct reference to something unusual. It honors the actual traffic cones collected by École Centrale's Networking Students' Association.",
+      "voice": "af_bella",
+      "metrics": {
+        "duration": 37.48,
+        "size_mb": 6.31,
+        "mean_volume": -16.5
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-30T11:03:55+00:00",
-  "last_success": "2026-12-30T11:05:08+00:00"
+  "last_run": "2026-12-31T11:25:26+00:00",
+  "last_success": "2026-12-31T11:27:17+00:00"
 }
