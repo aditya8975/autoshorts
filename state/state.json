@@ -255,10 +255,26 @@
         "mean_volume": -16.5
       },
       "status": "dry"
+    },
+    {
+      "id": "20270101-1137-squid",
+      "ts": "2027-01-01T11:38:55+00:00",
+      "ts_epoch": 1798803535.355055,
+      "topic_title": "Squid",
+      "judge_score": 7,
+      "title": "The Ghostly Squid Fossil Mystery",
+      "narration": "Why are true squid fossils practically missing from the Mesozoic, even though they ruled the ancient seas? These clever predators are mainly soft-bodied, like octopuses, and decay with shocking ease. Because of their delicate nature, fossil remains of true squid are very rare in the Mesozoic fossil record. Even their sturdy beaks tend to be extremely fragile and can be easily destroyed during preparation of the surrounding rock. And that is why scientists had to use scanning grinding tomography on carbonite concretions to finally reveal them! So their huge populations actually exceeded marine fishes long before their hidden fossils ever showed it!",
+      "voice": "af_heart",
+      "metrics": {
+        "duration": 39.4,
+        "size_mb": 6.9,
+        "mean_volume": -16.6
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2026-12-31T11:25:26+00:00",
-  "last_success": "2026-12-31T11:27:17+00:00"
+  "last_run": "2027-01-01T11:37:49+00:00",
+  "last_success": "2027-01-01T11:38:55+00:00"
 }
