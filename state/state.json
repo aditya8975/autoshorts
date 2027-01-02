@@ -271,10 +271,26 @@
         "mean_volume": -16.6
       },
       "status": "dry"
+    },
+    {
+      "id": "20270102-1041-voyager-golden-record",
+      "ts": "2027-01-02T10:44:47+00:00",
+      "ts_epoch": 1798886687.027946,
+      "topic_title": "Voyager Golden Record",
+      "judge_score": 8,
+      "title": "Voices in the Cosmic Ocean",
+      "narration": "How do you pack the entire story of Earth onto a single golden disc destined for the stars? Project manager John R. Casani gave Carl Sagan just fifteen hundred dollars and six weeks to create a message for extraterrestrials. Sagan and his team assembled greetings in fifty-five languages, natural sounds, and music from different cultures and eras. The disc also carries whale songs and an hour-long recording of human brainwaves compressed into a single minute. During that recording, Ann Druyan thought of Earth's history, civilizations, and what it was like to fall in love. Now cruising through interstellar space, this cosmic bottle says something profoundly hopeful about life on our world.",
+      "voice": "af_heart",
+      "metrics": {
+        "duration": 42.57,
+        "size_mb": 7.46,
+        "mean_volume": -16.4
+      },
+      "status": "dry"
     }
   ],
   "failures": 0,
   "skips": 0,
-  "last_run": "2027-01-01T11:37:49+00:00",
-  "last_success": "2027-01-01T11:38:55+00:00"
+  "last_run": "2027-01-02T10:41:29+00:00",
+  "last_success": "2027-01-02T10:44:47+00:00"
 }
